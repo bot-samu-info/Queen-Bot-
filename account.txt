@@ -1,1 +1,92 @@
-
+[
+    {
+        "key": "datr",
+        "value": "ayYtawFxoNCpC5a47IbP8_JW",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.258Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "sb",
+        "value": "ayYtazDveGW_ArzzUATU1rBn",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "c_user",
+        "value": "61597538716621",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "xs",
+        "value": "16%3AVpJbcNTMr075EQ%3A2%3A1798121276%3A-1%3A-1",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "locale",
+        "value": "en_US",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "pas",
+        "value": "61597538716621%3AJP9SSbly7t",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "vpd",
+        "value": "v1%3B509x331x1.9631249904632568",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "fr",
+        "value": "0rUgZjAyjCLjVpDfw.AWeE2KDchUyOBB5_o_JPCWyXl4wP19fi3S76hczyveYy3tCaKoE.BrLSZr..AAA.0.0.BrLlUk.AWdH6GWsTXr9r04hh84GkPHthI0",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "wl_cbv",
+        "value": "v2%3Bclient_version%3A3405%3Btimestamp%3A1798198564",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    },
+    {
+        "key": "fbl_st",
+        "value": "101436321%3BT%3A29969976",
+        "domain": "facebook.com",
+        "path": "/",
+        "hostOnly": false,
+        "creation": "2026-12-25T11:36:46.259Z",
+        "lastAccessed": "2026-12-25T11:36:46.259Z"
+    }
+]
